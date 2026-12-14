@@ -1,3 +1,5 @@
+"""Write the Sunlit Ribbon perfume recipe to entry.txt."""
+
 import os
 
 TEXT = (
